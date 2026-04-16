@@ -8,8 +8,13 @@
 
 Este projeto investiga a classificação automática de gêneros musicais a partir de espectrogramas MEL utilizando redes neurais convolucionais (CNNs), comparando o desempenho de um modelo baseline com um modelo treinado com dados sintéticos gerados por um Variational Autoencoder (VAE).
 
-O objetivo central é avaliar se o uso de **data augmentation neural** via VAE contribui para melhorar a capacidade de generalização do classificador.
+O objetivo central é avaliar se o uso de **data augmentation neural** via VAE contribui para melhorar a capacidade de generalização do classificador. Informação detalhada pode ser encontrado em Artigo_ML_2und.pdf
 
+## 📄 Artigo
+
+Leia o artigo completo do projeto:
+
+👉 [Baixar/visualizar artigo (PDF)](Artigo_ML_2und.pdf)
 ---
 
 ## 🧠 Contexto do Problema
